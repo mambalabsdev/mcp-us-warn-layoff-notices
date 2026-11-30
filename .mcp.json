@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-us-warn-layoff-notices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-us-warn-layoff-notices"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
