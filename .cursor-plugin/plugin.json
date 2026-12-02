@@ -1,7 +1,7 @@
 {
   "name": "mcp-us-warn-layoff-notices",
   "displayName": "US WARN Layoff Notices",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for US WARN Layoff Notices: state WARN layoff and closure notices as rows.",
   "author": {
     "name": "Mamba Labs",
