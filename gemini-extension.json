@@ -1,0 +1,25 @@
+{
+  "name": "mcp-us-warn-layoff-notices",
+  "version": "1.0.3",
+  "description": "MCP server for US WARN Layoff Notices: state WARN layoff and closure notices as rows.",
+  "mcpServers": {
+    "mcp-us-warn-layoff-notices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-us-warn-layoff-notices"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
