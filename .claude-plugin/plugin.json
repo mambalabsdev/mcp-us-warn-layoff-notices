@@ -1,0 +1,51 @@
+{
+  "name": "mamba-us-warn-layoff-notices",
+  "displayName": "US WARN Layoff Notices",
+  "version": "1.0.3",
+  "description": "MCP server for US WARN Layoff Notices: state WARN layoff and closure notices as rows.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/us-warn-layoff-notices",
+  "repository": "https://github.com/mambalabsdev/mcp-us-warn-layoff-notices",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "warn",
+    "layoffs",
+    "warn-notices",
+    "plant-closures",
+    "sales-signals",
+    "hr",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/us-warn-layoff-notices",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-us-warn-layoff-notices/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-us-warn-layoff-notices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-us-warn-layoff-notices@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-us-warn-layoff-notices"
+        "@mambalabsdev/mcp-us-warn-layoff-notices@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
