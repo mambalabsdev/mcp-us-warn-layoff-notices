@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs US WARN Layoff Notices actor on Apify. State WARN layoff notices as rows.
 
+![US WARN Layoff Notices output sample](docs/screenshots/us-warn-layoff-notices.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
