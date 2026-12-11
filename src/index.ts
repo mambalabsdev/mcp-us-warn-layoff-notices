@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search WARN layoff notices",
     description:
-      "Read WARN layoff and closure notices from state labor agencies in California, Colorado, Maryland, Texas, and Washington. Filter by date window, company name, and minimum employees affected. Returns one row per notice with company, location, employees affected, notice date, effective date, layoff type, and source link.",
+      "Read WARN layoff and closure notices from state labor agencies in California, Colorado, Maryland, Texas, and Washington. Filter by date window, company name, and minimum employees affected. Returns one row per notice with company, location, employees affected, notice date, effective date, layoff type, and source link. Each notice carries days_until_effective; watch mode (only_new with state_key) returns only new filings.",
     annotations: {
       title: "Search WARN layoff notices",
       readOnlyHint: true,
@@ -226,6 +226,8 @@ server.registerTool(
       companies: z.array(z.string()).optional().describe("Optional. Keep only notices whose company name contains one of these words, for example Amazon or Starbucks. Case does not matter. From Clay, wrap a column in a one item list."),
       min_employees: z.number().optional().describe("Optional. Keep only notices that name at least this many affected employees in the state. Default 0 (every notice)."),
       max_notices_per_state: z.number().optional().describe("Notices to return per state, newest first, 1 to 5000."),
+      only_new: z.string().optional().describe("true or false (default). true returns and charges only notices this state_key has not returned before, so a scheduled run is a feed of new WARN filings. Notice keys are kept in a key-value store in your own Apify account."),
+      state_key: z.string().optional().describe("Optional. Names the watch list for only_new, for example ca-tx-tech. Different keys keep separate histories. Default: default."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

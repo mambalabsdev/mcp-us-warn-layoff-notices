@@ -84,6 +84,8 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `companies` | array | no | Optional. Keep only notices whose company name contains one of these words, for example Amazon or Starbucks. Case does not matter. From Clay, wrap a column in a one item list. |
 | `min_employees` | number | no | Optional. Keep only notices that name at least this many affected employees in the state. Default 0 (every notice). |
 | `max_notices_per_state` | number | no | Notices to return per state, newest first, 1 to 5000. |
+| `only_new` | string | no | true or false (default). true returns and charges only notices this state_key has not returned before, so a scheduled run is a feed of new WARN filings. Notice keys are kept in a key-value store in your own Apify account. |
+| `state_key` | string | no | Optional. Names the watch list for only_new, for example ca-tx-tech. Different keys keep separate histories. Default: default. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
