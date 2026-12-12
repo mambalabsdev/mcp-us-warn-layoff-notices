@@ -1,6 +1,6 @@
 {
   "name": "mcp-us-warn-layoff-notices",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for US WARN Layoff Notices: state WARN layoff and closure notices as rows.",
   "mcpServers": {
     "mcp-us-warn-layoff-notices": {
